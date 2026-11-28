@@ -83,7 +83,7 @@
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=joaotelesr&theme=react-dark&hide_border=true&bg_color=0d1117&color=ff2e7e&line=ff2e7e&point=ffffff" />
+  <img width="95%" src="https://ghchart.rshah.org/ff2e7e/joaotelesr" alt="Gráfico de contribuições" />
 </p>
 
 ---
@@ -93,3 +93,4 @@
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2e7e,100:0d1117&height=100&section=footer" />
+
