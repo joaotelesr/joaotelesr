@@ -62,6 +62,30 @@
 
 ---
 
+## 🎓 Certifications
+
+### 💻 Technology & AI
+
+| Course | Institution | Year |
+|--------|-------------|------|
+| 🤖 Fluency – Fundamentals of Artificial Intelligence | SENAI | 2026 |
+| ⚖️ Ethics in Artificial Intelligence | SENAI | 2026 |
+| 🔐 Inside Cybersecurity | SENAI | 2026 |
+| 📊 Basic Excel | SENAI | 2026 |
+
+### 🌱 Sustainability & Professional Skills
+
+| Course | Institution | Year |
+|--------|-------------|------|
+| ♻️ Accelerating the Transition to a Circular Economy | SENAI | 2026 |
+| 🔄 Return Cycles for the Circular Economy | SENAI | 2026 |
+| 🌍 Circular Economy: Fundamentals and Actions | SENAI | 2026 |
+| 🍃 Demystifying Decarbonization | SENAI | 2026 |
+| 📋 Compliance: Prevent, Identify and Correct | SENAI | 2026 |
+| 🦺 Cross-Functional Skill – Workplace Safety | SENAI | 2026 |
+
+---
+
 ## 🚀 Featured Projects
 
 <p align="center">
