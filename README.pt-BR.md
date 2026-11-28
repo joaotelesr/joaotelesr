@@ -42,7 +42,7 @@
 ## 🛠️ Tecnologias e Ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,sqlite,git,github,vscode,figma&theme=dark" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,mysql,sqlite,git,github,vscode,figma&theme=dark" alt="Skills" />
 </p>
 
 ### 📈 Aprendendo agora
